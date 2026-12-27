@@ -1,0 +1,33 @@
+{
+ "n": 5106,
+ "name": "Racing Games Organizer",
+ "function": "racing games organizer with cards, collections, records and shared responsibilities",
+ "palette": "#caffbf",
+ "layout": "arcade",
+ "port": 51060,
+ "defaults": [
+  18.0,
+  4.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  13.5,
+  1.93,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (races)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 88 q38-52 76-64 M22 102 q44-40 84-44\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M34 84 l10 6 M54 68 l10 6 M74 54 l10 5\" stroke=\"#caffbf\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\"/></svg>"
+}
